@@ -1,3 +1,6 @@
+* [Pray Tell Sketch Cloud Document](https://sketch.cloud/s/9xjxQ)
+* [Pray Tell Website Assets](https://drive.google.com/drive/folders/1DI2eWDVm4mg2-uKIh5Td16w25gU-PPi7?usp=sharing)
+
 ## Edits for both the "Register" and "Trade" popups
 In Squarespace you click on the link to open the popup and then edit its contents ([see this video](https://drive.google.com/file/d/0B12GrTw2PTq9Rkg2U1Vxc2JsX3ltNndteHFlRjIwR0NqbWE0/view?usp=sharing)).
 ![pop up edits - double click the button text](https://i.ibb.co/hRCzb1p/pop-up-edits.png)
