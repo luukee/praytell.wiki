@@ -9,7 +9,10 @@ You can add special text to any of the images "Filename (Optional)" text for til
 ![tilting images with text in Filename](https://i.ibb.co/4sWjD18/tilting-images.png)
 
 ## Two versions of the site
-1) Public & 2) Password Protected
+1. Public facing version - only option is to "Register to Purchase"
+visitors can only see the homepage no other pages.
+2. Registered version - visitors have the option to purchase.
+visitors can see the cart, products and checkout.
 ![praytell squarespace pages](https://i.ibb.co/ZSLBvDV/praytell-pages.jpg)
 
 Any changes you make to text or images on version 1 you will have to make on version 2. To keep them looking the same(if you want).
