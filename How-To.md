@@ -12,3 +12,5 @@ You can add special text to any of the images "Filename (Optional)" text for til
 ![praytell squarespace pages](https://i.ibb.co/ZSLBvDV/praytell-pages.jpg)
 
 Any changes you make to text or images on version 1 you will have to make on version 2. To keep them looking the same(if you want).
+
+How to change the "Wine Home" page password. [see this video](https://drive.google.com/file/d/0B12GrTw2PTq9RzI3Vk9qSmlHQ2RlbzdYM2lIWXlYbWt6bEp3/view?usp=sharing)
