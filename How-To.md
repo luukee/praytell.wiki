@@ -2,9 +2,13 @@
 In Squarespace click on the wine bottle and edit its contents. Select to show the caption, save and click directly on the caption to edit. ([see this video](https://streamja.com/meorW)).
 ![pop up edits - wine title/caption](https://i.ibb.co/0sLwzCR/praytell-wine-caption.png)
 
-## Edits for both the "Register" and "Trade" popups
+## Edit "Trade" popups
 In Squarespace you click on the link to open the popup and then edit its contents ([see this video](https://drive.google.com/file/d/0B12GrTw2PTq9Rkg2U1Vxc2JsX3ltNndteHFlRjIwR0NqbWE0/view?usp=sharing)).
 ![pop up edits - double click the button text](https://i.ibb.co/hRCzb1p/pop-up-edits.png)
+
+## Edit "Wine" popups
+In Squarespace you click on the wine bottle to open the popup and then edit its contents. Repeat this for both the "Home" for all customers facing page, and the "Wine Home" for approved customers page, sections. ([see this video](https://streamja.com/Qp32X)).
+![pop up edits - double click the bottle image](https://i.ibb.co/ry7XXJP/praytell-edit-wine-popup.png)
 
 ## Tilting Images
 You can add special text to any of the images "Filename (Optional)" text for tilting ([see this video](https://drive.google.com/file/d/1X4cezOdKp00Dmh9iKv5chlpC2iMFMmmh/view?usp=sharing)).
