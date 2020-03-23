@@ -1,4 +1,4 @@
-## Add Wine Title
+## Edit/Add Wine Title/Caption
 In Squarespace click on the wine bottle and edit its contents. Select to show the caption, save and click directly on the caption to edit. ([see this video](https://streamja.com/meorW)).
 ![pop up edits - wine title/caption](https://i.ibb.co/0sLwzCR/praytell-wine-caption.png)
 
